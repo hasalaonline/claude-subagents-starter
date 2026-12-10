@@ -1,0 +1,10 @@
+{
+  "name": "claude-subagents-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Five practical Claude Code subagents, with a tiny project to try them on.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
